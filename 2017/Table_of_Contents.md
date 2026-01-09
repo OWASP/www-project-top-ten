@@ -27,7 +27,7 @@ redirect_from:
 Project Page: <a href="{{site.github.url}}" title="{{site.project.name}}"> {{site.project.name}}</a><br>
 <div>
 {%- include t10_subsection.html text="About OWASP" pos="right" -%}
-The Open Web Application Security Project (OWASP) is an open community dedicated to enabling organizations to develop, purchase, and maintain applications and APIs that can be trusted.
+The Open Worldwide Application Security Project (OWASP) is an open community dedicated to enabling organizations to develop, purchase, and maintain applications and APIs that can be trusted.
 <br>
 <br>
 At OWASP, you'll find free and open:<br>
