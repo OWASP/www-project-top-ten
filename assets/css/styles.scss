@@ -29,3 +29,14 @@ table td, .table tr {
 }
 
 table tbody tr:nth-child(odd) { background-color: transparent; } 
+
+/* Improve link hover visibility */
+
+a {
+  transition: color 0.2s ease-in-out;
+}
+
+a:hover {
+  text-decoration: underline;
+  opacity: 0.85;
+}
