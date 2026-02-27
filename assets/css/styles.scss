@@ -29,3 +29,16 @@ table td, .table tr {
 }
 
 table tbody tr:nth-child(odd) { background-color: transparent; } 
+
+/* Improve table readability and add subtle hover effect */
+
+table tbody tr:hover,
+.mytable tbody tr:hover {
+    background-color: #f5f5f5;
+    transition: background-color 0.2s ease-in-out;
+}
+
+table td,
+.mytable td {
+    padding: 6px 8px;
+}
