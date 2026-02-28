@@ -17,7 +17,7 @@ Previous versions are available at [OWASP Top Ten 2021](https://owasp.org/Top10/
 
 The OWASP Top 10 is a standard awareness document for developers and web application security. It represents a broad consensus about the most critical security risks to web applications.
 
-<p class="callout-mono right">Globally recognized by developers as the first step towards more secure coding.</p>
+<p class="callout-mono right">Widely recognized by the global developer community as a foundational step toward secure software development.</p>
 
 Companies should adopt this document and start the process of ensuring that their web applications minimize these risks. Using the OWASP Top 10 is perhaps the most effective first step towards changing the software development culture within your organization into one that produces more secure code.<br>
 <br>
