@@ -16,7 +16,7 @@
 
 ### Social
 
-- [Twitter](https://twitter.com/owasptop10)
+- [X](https://x.com/owasptop10)
 
 ### Code Repository
 
